@@ -1,5 +1,6 @@
-# Employee WhatsApp Automation
+# PowerShell WhatsApp Automation Without API
 
+PowerShell WhatsApp Automation Without API
 API-free WhatsApp automation solution built with PowerShell and Excel.
 
 ## Overview
